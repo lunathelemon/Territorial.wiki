@@ -1,0 +1,1 @@
+[test image](wiki/assets/plinth_of_peeking_states.png)
