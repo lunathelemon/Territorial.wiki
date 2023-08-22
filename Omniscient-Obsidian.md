@@ -1,5 +1,7 @@
 Omniscient Obsidian is a rare living block sometimes found in Nether Portal Ruins. It has been known to attack players when provoked and can only be mined by players that hide from its sight. 
 
+<img src="https://github.com/lunathelemon/Territorial/blob/1.19/wiki/assets/omniscient_ruined_portal.png?raw=true" width="1000">
+
 ### Growing Omniscient Obsidian
 Omniscient Obsidian will slowly expand into any adjacent Obsidian blocks. This process is permanent and cannot be reversed.
 
