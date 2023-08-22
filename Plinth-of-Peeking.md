@@ -9,7 +9,7 @@ Plinths harness the power of omniscient obsidian, placed in the same formation a
 | 3 | 83 Omniscient Obsidian | 200 Blocks | 3 minutes - 6 minutes |
 | 4 | 164 Omniscient Obsidian | 400 Blocks | 6 minutes - 10 minutes |
 
-<code>* = Range in blocks from the centre of a Plinth before a player is kicked from peeking</code>
+<code>* = Range in blocks from the centre of a Plinth before a player is kicked from peeking</code><br>
 <code>** = Length a player can peek before being returned to the plinth</code>
 
 ### Images
